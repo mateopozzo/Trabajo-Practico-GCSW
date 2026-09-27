@@ -1,5 +1,5 @@
-public ProductOperator{
-    public int product(int a, int b){
-        return a*b;
+public class ProductOperator{
+    public static int product(int a, int b) {
+        return a * b;
     }
 }
