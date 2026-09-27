@@ -1,4 +1,4 @@
-# Trabajo-Practico-GSWC
+# Trabajo-Practico-GCSW
 
 Trabajo práctico de Gestión de la Configuración de Software. Es un programa Java simple que imprime "Hello World" y el producto de dos números usando la clase `ProductOperator`.
 
