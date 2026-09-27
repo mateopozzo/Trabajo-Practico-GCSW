@@ -1,2 +1,6 @@
 .idea/
 .vscode/
+
+# Artefactos de compilación
+out/
+*.class
